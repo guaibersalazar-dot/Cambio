@@ -1,0 +1,6 @@
+{
+  "name": "Modificación de Catálogos en Masa",
+  "description": "Herramienta web para cargar catálogos XLS, validar códigos CKD en la hoja TODAS LAS PARTES, aplicar reemplazos filtrados por modelo desde la base de datos y descargar el XLS modificado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
